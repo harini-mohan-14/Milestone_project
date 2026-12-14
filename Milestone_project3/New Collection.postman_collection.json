@@ -8,17 +8,6 @@
   },
   "item": [
     {
-      "name": "getall",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": ""
-        }
-      },
-      "response": []
-    },
-    {
       "name": "http://localhost:5000/api/tasks",
       "request": {
         "method": "POST",
@@ -73,7 +62,7 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://localhost:5000/api/tasks/6b1e485be082d48fd547ecb1",
+          "raw": "http://localhost:5000/api/tasks/6b1e46bbe082d48fd547ecb0",
           "protocol": "http",
           "host": [
             "localhost"
@@ -82,7 +71,7 @@
           "path": [
             "api",
             "tasks",
-            "6b1e485be082d48fd547ecb1"
+            "6b1e46bbe082d48fd547ecb0"
           ]
         }
       },
@@ -317,6 +306,76 @@
               "key": "order",
               "value": "desc"
             }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:5000/api/tasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:5000/api/tasks",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Learn MongoDB Atlas\",\r\n  \"description\": \"Testing cloud database connection\",\r\n  \"status\": \"Pending\",\r\n  \"priority\": \"High\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:5000/api/tasks/summary",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/summary",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks",
+            "summary"
           ]
         }
       },
